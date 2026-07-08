@@ -323,3 +323,39 @@
 #btn-volver:hover {
   transform: translatey(1px);
 }
+
+
+/* =========================================
+   BOTÓN PREMIUM (ESTADÍSTICAS)
+   ========================================= */
+/* Contenedor que centra el botón perfectamente */
+.contenedor-boton-premium {
+  display: flex;
+  justify-content: center; 
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+/* El estilo elegante del botón */
+.btn-premium {
+  display: inline-block;
+  text-decoration: none;
+  color: #1a5c32;
+  background-color: transparent;
+  border: 1px solid #1a5c32;
+  padding: 12px 28px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  border-radius: 3px;
+  transition: all 0.4s ease;
+}
+
+/* El efecto al pasar el mouse */
+.btn-premium:hover {
+  background-color: #1a5c32;
+  color: #ffffff;
+  box-shadow: 0 8px 15px rgba(26, 92, 50, 0.2);
+  transform: translateY(-2px);
+}

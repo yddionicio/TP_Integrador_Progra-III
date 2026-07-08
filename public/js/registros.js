@@ -39,7 +39,7 @@ async function cargarLogs() {
 }
 
 // ==========================================
-// CARGAR LAS ESTADÍSTICAS Y TOP 10
+// CARGAR LAS ESTADÍSTICAS Y TOP 10  MAS VENDIDOS.
 // ==========================================
 async function cargarEstadisticas() {
   try {
@@ -121,7 +121,7 @@ if (btnExportarExcel) {
     XLSX.utils.book_append_sheet(
       libroExcel,
       XLSX.utils.table_to_sheet(tablaProductos),
-      "Más Vendidos",
+      "Más Vendidos", 
     );
     XLSX.utils.book_append_sheet(
       libroExcel,

@@ -14,7 +14,7 @@ const pdfRoutes = require("./src/api/pdfRoutes");
 app.use(
   cors({
     origin: function (origin, callback) {
-      callback(null, true);
+      callback(null, false);
     },
     credentials: true,
   }),
@@ -33,7 +33,7 @@ const iniciarServidor = async () => {
   try {
     await conectarDB();
     // Sincroniza los modelos con la BD (crea las tablas si no existen)
-    await sequelize.sync({ force: false });
+    await sequelize.sync({ force: true });
     console.log("Base de datos y tablas sincronizadas.");
 
     app.listen(PUERTO, () => {
